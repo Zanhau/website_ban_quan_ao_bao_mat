@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' https://fonts.googleapis.com https://unpkg.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com https://unpkg.com; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; form-action 'self';">
+    <title>Cửa hàng áo quần nam</title>
+    <link rel="stylesheet" href="shopaoquan.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Shop MVISU</h1>
+            </div>
+            <nav>
+                <ul class="navbar">
+                    <li><a href="shopaoquan.html">Trang chủ</a></li>
+                    <li class="dropdown">
+                        <a href="#">Áo <span>&#9662;</span></a>
+                        <ul class="dropdown-content">
+                            <li><a href="aosomi.html">Áo sơ mi</a></li>
+                            <li><a href="aothun.html">Áo thun</a></li>
+                            <li><a href="aokhoac.html">Áo khoác</a></li>
+                            <li><a href="aopolo.html">Áo Polo</a></li>
+                            <li><a href="aobalo.html">Áo ba lỗ</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Quần <span>&#9662;</span></a>
+                        <ul class="dropdown-content">
+                            <li><a href="quanjean.html">Quần Jean</a></li> 
+                            <li><a href="quantay.html">Quần Tây</a></li>
+                            <li><a href="quanshort.html">Quần short</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="uudaikhach.html">Ưa Đãi</a></li>
+                    <li><a href="webtaikhoan.php">Tài khoản</a></li>
+                    <li><a href="lienhe.html">Liên hệ</a></li>
+                </ul>
+            </nav>
+            <div class="search-cart">
+                <form action="timkiem.html" method="GET" class="search-form">
+                    <input type="text" name="search" placeholder="Tìm kiếm sản phẩm..." class="search-input" required>
+                    <button type="submit" class="search-button">Tìm kiếm</button>
+                </form>
+                <a href="giohang.html">                
+                <button class="cart-button">
+                    Giỏ hàng (0)
+                </button>
+            </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="product-container">
+            <!-- sản phẩm 1 -->
+            <div class="product-card">
+                <img src="ao-da-nam-den.jpg" alt="Áo Dạ Nam ">
+                <h3>Áo Dạ Nam</h3>
+                <p class="price">300,000 VND</p>
+                <button class="add-to-cart" data-product-id="1" data-product-name="Áo Dạ Nam" data-product-price="300000">Thêm vào giỏ hàng</button>
+            </div>
+            <!-- sản phẩm 2 -->
+            <div class="product-card">
+                <img src="ao-hoodie zip-xam.jpg" alt="Áo Hoodie zip">
+                <h3>Áo Hoodie Zip</h3>
+                <p class="price">250,000 VND</p>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 3 -->
+            <div class="product-card">
+                <img src="ao-polo-nam-boy-pho-trang.jpg" alt="Áo Polo Boy Phố">
+                <h3>Áo Polo Boy Phố</h3>
+                <p class="price">150,000 VND</p>
+                <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+           <!-- sản phẩm 4 -->
+           <div class="product-card">
+            <img src="ao-khoac-du-local-brand-warrior.jpg" alt="Áo Khoác dù local brand warrior">
+            <h3>Áo Khoác Dù Local Brand Warrior</h3>
+            <p class="price">300,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm 5 -->
+        <div class="product-card">
+            <img src="ao-sweater.jpg" alt="Áo Sweater Nam">
+            <h3>Áo Sweater Nam</h3>
+            <p class="price">130,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 6 -->
+           <div class="product-card">
+            <img src="ao-khoac-nam-chong-nang.jpg" alt="Áo Khoác Nam Chống Nắng">
+            <h3>Áo Khoác Nam Chống Nắng</h3>
+            <p class="price">120,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm 7 -->
+        <div class="product-card">
+            <img src="ao-polo-phong-cach-co-gian-trang.jpg" alt="Áo Polo Phong Cách Co Giãn">
+            <h3>Áo Polo Phong Cách Co Giãn</h3>
+            <p class="price">120,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 8 -->
+           <div class="product-card">
+            <img src="ao-polo-unsex essefaust.jpg" alt="Áo Polo Unsex Essefaust">
+            <h3>Áo Polo Unsex Essefaust</h3>
+            <p class="price">150,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm 9 -->
+        <div class="product-card">
+            <img src="ao-thun-bo-in ice ice-den-3.jpg" alt="Áo Thun Bộ Kiểu ice ice">
+            <h3>Áo Thun Bộ Kiểu ice ice</h3>
+            <p class="price">100,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 10 -->
+           <div class="product-card">
+            <img src="ao-khoac-ni-cotton-nam-den.jpg" alt="Áo Khoác Nỉ Cotton Nam ">
+            <h3>Áo Khoác Nỉ Cotton Nam</h3>
+            <p class="price">350,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm 11 -->
+        <div class="product-card">
+            <img src="ao-hoodie sunshine-den.jpg" alt="Áo Hoodie Sunshine">
+            <h3>Áo Hoodie Sunshine</h3>
+            <p class="price">150,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 12 -->
+           <div class="product-card">
+            <img src="ao-Polo-Nam-co-be-MCQ-den.jpg" alt="Áo Polo Nam MCQ">
+            <h3>Áo Polo Nam MCQ</h3>
+            <p class="price">80,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm 13 -->
+        <div class="product-card">
+            <img src="ao-sat-nach-tinofun-den.jpg" alt="Áo ba lỗ Tinofun">
+            <h3>Áo ba lỗ Tinofun</h3>
+            <p class="price">150,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm  14 -->
+           <div class="product-card">
+            <img src="ao-sat-nach-seven basic-black.jpg" alt="Áo Ba Lỗ Seven Basic">
+            <h3>Áo Ba Lỗ Seven Basic</h3>
+            <p class="price">80,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm  15 -->
+        <div class="product-card">
+            <img src="ao-so-mi-basic-chat-kaki-den.jpg" alt="Áo Sơ Mi Basic Chất Kaki">
+            <h3>Áo Sơ Mi Basic Chất Kaki</h3>
+            <p class="price">300,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+        <!-- sản phẩm 16 -->
+        <div class="product-card">
+            <img src="ao-so-mi-dui-coc-tay-xanh.jpg" alt="Áo Sơ Mi Đũi Cổ Cọc Tay">
+            <h3>Áo Sơ Mi Đũi Cổ Cọc Tay</h3>
+            <p class="price">150,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm  17 -->
+           <div class="product-card">
+            <img src="ao-so-mi-ke-soc-tay-1.jpg" alt="Áo Sơ Mi Kẻ Sọc Tay">
+            <h3>Áo Sơ Mi Kẻ Sọc Tay</h3>
+            <p class="price">120,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm 18 -->
+        <div class="product-card">
+            <img src="ao-so-mi-tay-dai-trang.jpg" alt="Áo Sơ Mi Tay Dài">
+            <h3>Áo Sơ Mi Tay Dài</h3>
+            <p class="price">200,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm  19 -->
+           <div class="product-card">
+            <img src="ao-so-mi-ngan-tay-hong.jpg" alt="Áo Sơ Mi Ngắn Tay">
+            <h3>Áo Sơ Mi Ngắn Tay</h3>
+            <p class="price">200,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm  20 -->
+        <div class="product-card">
+            <img src="quan-jean-baggy-3.jpg" alt="Quần Jean Kiểu Baggy">
+            <h3>Quần Jean Kiểu Baggy</h3>
+            <p class="price">200,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 21 -->
+           <div class="product-card">
+            <img src="quan-jean-co-gian-wash-2.jpg" alt="Quần Jean Co Giãn Wash">
+            <h3>Quần Jean Co Giãn Wash</h3>
+            <p class="price">250,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm 22 -->
+        <div class="product-card">
+            <img src="quan-jean-dang-skinny-1.jpg" alt="Quần Jean Dàn Skinny">
+            <h3>Quần Jean Dàn Skinny</h3>
+            <p class="price">190,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 23 -->
+           <div class="product-card">
+            <img src="quan-short-chat-bo-catton-2.jpg" alt="Quần Short Chất Bò Catton">
+            <h3>Quần Short Chất Bò Catton</h3>
+            <p class="price">210,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm 24 -->
+        <div class="product-card">
+            <img src="quan-short-poly-1.jpg" alt="Quần Short Poly">
+            <h3>Quần Short Poly</h3>
+            <p class="price">100,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 25 -->
+           <div class="product-card">
+            <img src="quan-tay-anyoung-3.jpg" alt="Quần Tây Anyoung">
+            <h3>Quần Tây Anyoung</h3>
+            <p class="price">250,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm 26 -->
+        <div class="product-card">
+            <img src="quan-tay-han-quoc-jbagy-den.jpg" alt="Quần Tây Hàn Quốc">
+            <h3>Quần Tây Hàn Quốc</h3>
+            <p class="price">400,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+         <!-- sản phẩm 27 -->
+         <div class="product-card">
+            <img src="quan-tay-ong-con-xam.jpg" alt="Quần Jean Ống côn">
+            <h3>Quần Jean Ống côn</h3>
+            <p class="price">230,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+         <!-- sản phẩm 28 -->
+         <div class="product-card">
+            <img src="quan-short-kaki-1.jpg" alt="Quần Short Kaki">
+            <h3>Quần Short Kaki</h3>
+            <p class="price">150,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+        </div>
+        <!-- sản phẩm  29 -->
+        <div class="product-card">
+            <img src="ao-thun-co-tron-1.jpg" alt="Áo Thun Cổ Trơn">
+            <h3>Áo Thun Cổ Trơn</h3>
+            <p class="price">180,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+        <!-- sản phẩm 30-->
+        <div class="product-card">
+            <img src="ao-thun-phong-cach-nam-den.jpg" alt="Áo Thun Phong Cách Nam">
+            <h3>Áo Thun Phong Cách Nam</h3>
+            <p class="price">80,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm  31 -->
+        <div class="product-card">
+            <img src="ao-thun-tron-den.jpg" alt="Áo Thun Trơn">
+            <h3>Áo Thun Trơn</h3>
+            <p class="price">80,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+        <!-- sản phẩm 32-->
+        <div class="product-card">
+            <img src="ao-thun-unisex-fight for-your-right-den.jpg" alt="Áo Thun Unisex Fight For Your Right">
+            <h3>Áo Thun Unisex Fight For Your Right</h3>
+            <p class="price">150,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 33-->
+        <div class="product-card">
+            <img src="ao-thun-unisex-woops-1.jpg" alt="Áo Thun Unisex Woops">
+            <h3>Áo Thun Unisex Woops</h3>
+            <p class="price">120,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 34-->
+        <div class="product-card">
+            <img src="ao-sat-nach-tap-gym-2.jpg" alt="Áo Ba Lỗ Tập Gym">
+            <h3>Áo Ba Lỗ Tập Gym</h3>
+            <p class="price">120,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 35-->
+        <div class="product-card">
+            <img src="ao-sat-nach-tanktop1.jpg" alt="Áo Ba Lỗ Kiểu TankTop">
+            <h3>Áo Ba Lỗ Kiểu TankTop</h3>
+            <p class="price">220,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+            <!-- sản phẩm 36-->
+        <div class="product-card">
+            <img src="ao-sweater novita-den .jpg" alt="Áo Sweater Novita">
+            <h3>Áo Sweater Novita</h3>
+            <p class="price">180,000 VND</p>
+            <button class="add-to-cart">Thêm vào giỏ</button>
+            </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2024 Shop uần áo Mvisu .Tất cả niềm tự hào của của mọi lứa tuổi.</p>
+        </div>
+        <ul class="navbar2">
+            <li><a href="shopaoquan.html">Trang chủ</a></li>
+            <li class="dropdown">
+                <a href="#">Áo <span>&#9662;</span></a>
+                <ul class="dropdown-content">
+                    <li><a href="aosomi.html">Áo sơ mi</a></li>
+                    <li><a href="aothun.html">Áo thun</a></li>
+                    <li><a href="aokhoac.html">Áo khoác</a></li>
+                    <li><a href="aopolo.html">Áo Polo</a></li>
+                    <li><a href="aobalo.html">Áo ba lỗ</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="#">Quần <span>&#9662;</span></a>
+                <ul class="dropdown-content">
+                    <li><a href="quanjean.html">Quần Jean</a></li> 
+                    <li><a href="quantay.html">Quần Tây</a></li>
+                    <li><a href="quanshort.html">Quần short</a></li>
+                </ul>
+            </li>
+            <li><a href="uudaikhach.html">Ưa Đãi</a></li>
+            <li><a href="webtaikhoan.html">Tài khoản</a></li>
+            <li><a href="lienhe.html">Liên hệ</a></li>
+        </ul>
+        <div class="social-icons">
+            <img src="https://cdn.builder.io/api/v1/image/assets/TEMP/8d89d82697ddded33000e0c3bb2bd13a8a69730a6eeb880933765cfd07a267b4?placeholderIfAbsent=true&apiKey=f19660e0aae841e7a6c5462aa7b84b85" alt="Social Icon 1" class="social-icon">
+            <img src="https://cdn.builder.io/api/v1/image/assets/TEMP/725d014648457f3d9768705ef45b6528ba1cd72bbace14003a14069b81f5cbfd?placeholderIfAbsent=true&apiKey=f19660e0aae841e7a6c5462aa7b84b85" alt="Social Icon 2" class="social-icon">
+            <img src="https://cdn.builder.io/api/v1/image/assets/TEMP/db3837275e6e2cbde4cfed148c66956900f90feffcbfcee8d59a3379c4ad950f?placeholderIfAbsent=true&apiKey=f19660e0aae841e7a6c5462aa7b84b85" alt="Social Icon 3" class="social-icon">
+            <img src="https://cdn.builder.io/api/v1/image/assets/TEMP/917cae475fa1913d791f963a78f9a2395e6e92d84b571a0c32c171575f6fee1a?placeholderIfAbsent=true&apiKey=f19660e0aae841e7a6c5462aa7b84b85" alt="Social Icon 4" class="social-icon">
+            <img src="https://cdn.builder.io/api/v1/image/assets/TEMP/b8f31ef1f8dc8217bcb9df597a81a518ff5986eb0f2e4ab319833fb419ffb0e7?placeholderIfAbsent=true&apiKey=f19660e0aae841e7a6c5462aa7b84b85" alt="Social Icon 5" class="social-icon">
+          </div>
+    </footer>
+    <script>
+        function readCartSafe() {
+            try {
+                const cart = JSON.parse(localStorage.getItem('cart')) || [];
+                return Array.isArray(cart) ? cart : [];
+            } catch (error) {
+                localStorage.removeItem('cart');
+                return [];
+            }
+        }
+
+        function updateCartCount() {
+            const cart = readCartSafe();
+            const cartButton = document.querySelector('.cart-button');
+            if (cartButton) {
+                cartButton.textContent = `Giỏ hàng (${cart.length})`;
+            }
+        }
+
+        function parsePrice(priceText) {
+            const numberText = String(priceText || '').replace(/[^\d]/g, '');
+            return Number(numberText);
+        }
+
+        document.querySelectorAll('.add-to-cart').forEach(button => {
+            button.addEventListener('click', function() {
+                const productCard = this.closest('.product-card');
+
+                const productId = this.dataset.productId || productCard?.querySelector('img')?.getAttribute('src') || crypto.randomUUID();
+                const productName = this.dataset.productName || productCard?.querySelector('h3')?.textContent?.trim();
+                const productPrice = Number(this.dataset.productPrice) || parsePrice(productCard?.querySelector('.price')?.textContent);
+
+                if (!productName || productName.length > 100 || !Number.isInteger(productPrice) || productPrice <= 0) {
+                    alert('Thông tin sản phẩm không hợp lệ.');
+                    return;
+                }
+
+                const cart = readCartSafe();
+                const existedProduct = cart.find(item => item.id === productId);
+
+                if (existedProduct) {
+                    existedProduct.quantity = Math.min(Number(existedProduct.quantity || 1) + 1, 99);
+                } else {
+                    cart.push({
+                        id: productId,
+                        name: productName,
+                        price: productPrice,
+                        quantity: 1
+                    });
+                }
+
+                localStorage.setItem('cart', JSON.stringify(cart));
+                updateCartCount();
+                alert('Đã thêm sản phẩm vào giỏ hàng.');
+            });
+        });
+
+        updateCartCount();
+    </script>
+</body>
+</html>
